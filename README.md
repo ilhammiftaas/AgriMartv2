@@ -101,7 +101,7 @@ Folder [`docs/screenshots/`](docs/screenshots/) disediakan sebagai tempat menyim
 
 ### Opsi A: Download Paket Rilis (`v1.0.0`)
 
-1. Unduh **`AgriMartv2-v1.0.0-win.zip`** dari halaman **GitHub Releases (`v1.0.0`)**, lalu ekstrak ke satu folder.
+1. Unduh **`AgriMartv2-v1.0.0-win.zip`** dari halaman **[GitHub Releases (`v1.0.0`)](https://github.com/ilhammiftaas/AgriMartv2/releases/tag/v1.0.0)**, lalu ekstrak ke satu folder.
 2. Impor file **`db_toko_pertanian.sql`** ke MySQL / XAMPP (melalui phpMyAdmin atau perintah `mysql -u root -p < db_toko_pertanian.sql`).
 3. *(Opsional)* Sesuaikan `DbServer`, `DbPort`, `DbName`, atau `connectionStrings` di **`AgriMartv2.exe.config`** apabila MySQL tidak berjalan di konfigurasi default lokal (`127.0.0.1:3306`, database `agrimart`).
 4. Jalankan **`AgriMartv2.exe`** dan login menggunakan akun demo di bawah.
@@ -113,7 +113,7 @@ Folder [`docs/screenshots/`](docs/screenshots/) disediakan sebagai tempat menyim
 
 1. Clone repositori ini:
    ```powershell
-   git clone https://github.com/<username-anda>/AgriMartv2.git
+   git clone https://github.com/ilhammiftaas/AgriMartv2.git
    cd AgriMartv2
    ```
 2. Impor database:
@@ -193,4 +193,5 @@ Pastikan nilai `Hash` yang muncul sama persis dengan tabel di atas (juga tersedi
 
 ---
 
-*Proyek portofolio **AgriMart v2** — v1.0.0.*
+*Proyek portofolio **AgriMart v2** — v1.0.0. Diluncurkan di bawah [Lisensi MIT](LICENSE).*  
+*Untuk kebijakan keamanan dan pelaporan kerentanan, lihat [SECURITY.md](SECURITY.md).*
