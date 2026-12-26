@@ -1,0 +1,78 @@
+## Visual Studio & VB.NET (.gitignore)
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+Generated\ Files/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# Build & debug artifacts
+*.pdb
+*.cache
+*.log
+*.tmp
+*.tmp_proj
+*.binlog
+*.ilk
+*.meta
+*.pch
+*.pidb
+*.svclog
+*.scc
+*.vspscc
+*.vssscc
+TestResult*/
+BuildLog.*
+
+# Sensitive / local overrides
+*.env
+*.pfx
+*.snk
+*.publishsettings
+App.config.local
+
+# OS & temporary files
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+~$*
+*~
+
+# Local release packaging & large binaries (unggah lewat GitHub Releases)
+release_package/
+_prebuilt_release/
+*.zip
+*.sha256
+AgriMartV2.exe
